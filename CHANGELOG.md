@@ -19,7 +19,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Changed
 
-- **Provider SDK minimums**: `elevenlabs>=2.80.0`, `speechmatics-rt>=1.3.0`, `google-cloud-speech>=2.41.0` and `google-genai>=3.6.1`.
+- **Provider SDK versions**: `elevenlabs==2.80.0` (exact, so an app installing the extra gets one reproducible version), `speechmatics-rt>=1.3.0`, `google-cloud-speech>=2.41.0` and `google-genai>=3.6.1`.
 - **Gemini Live uses the `v1beta` API**: `GeminiLiveSttConfig.api_version` defaults to `v1beta`, where `gemini-3.1-flash-live-preview` lives; google-genai 3.x would otherwise call `v1` and get HTTP 404.
 - **Semantic error rate uses `gemini-4-hydrogen`**: on a 25-row sample it tracks the previous `gemini-3.1-pro-preview` scores closely (correlation 0.97, about 1.4 points higher on average) at roughly a third of the cost.
 - **`SpeechmaticsSttConfig.model`** replaces `operating_point` and reaches `TranscriptionConfig.model`, since `speechmatics-rt` deprecates `operating_point`. The default stays `"enhanced"`; `"standard"` selects the basic model.

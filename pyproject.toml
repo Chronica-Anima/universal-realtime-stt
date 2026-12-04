@@ -33,7 +33,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-elevenlabs = ["elevenlabs>=2.80.0"]
+elevenlabs = ["elevenlabs==2.80.0"]
 speechmatics = ["speechmatics-rt>=1.3.0"]
 google = ["google-cloud-speech>=2.41.0"]
 gemini = ["google-genai>=3.6.1"]
